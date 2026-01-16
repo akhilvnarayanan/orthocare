@@ -1,0 +1,107 @@
+You are an experienced **full-stack web developer and product architect**.
+
+I want to build a **web application for a Custom Orthopaedic Footwear business**. The primary goal is to validate the business quickly by delivering a **clean, functional, production-ready , with a strong focus on core functionality rather than advanced UI.
+
+---
+
+## App Objective
+
+Build a **responsive web application** that enables:
+
+* Customers to explore services and book consultations
+* Staff to manage customers, appointments, and custom footwear orders
+* Admin to monitor enquiries, appointments, and order status end-to-end
+
+---
+
+## Mandatory Tech Stack
+
+* **Frontend:** React (preferred) or Next.js
+* **Backend:** Node.js with Express
+* **Database:** PostgreSQL (using Prisma or Sequelize ORM)
+* **Authentication:** Email + password–based authentication
+
+---
+
+## Core Features
+
+### 1. Public Website
+
+* Home page with business overview and clear call-to-action
+* Services page including:
+
+  * Custom orthopaedic footwear
+  * Footwear modification
+* Contact page with enquiry form
+* Mobile-first, fully responsive design
+
+---
+
+### 2. Appointment Booking
+
+* Consultation booking form capturing:
+
+  * Name, phone number, email
+  * Service type
+  * Preferred date and time
+* Persist bookings in the database
+* Admin interface to view, approve, reschedule, or cancel bookings
+
+---
+
+### 3. Authentication & Role Management
+
+* User roles:
+
+  * Admin
+  * Staff (Podiatrist)
+* Secure login system
+* Role-based access control across the application
+
+---
+
+### 4. Admin Dashboard
+
+* Dashboard overview showing:
+
+  * Today’s appointments
+  * Pending footwear orders
+* Customer management:
+
+  * Create and view customer profiles
+  * Track visit and consultation history
+* Footwear order management:
+
+  * Associate orders with customers
+  * Upload foot photos and measurements
+  * Track order status:
+
+    * Assessment
+    * Production
+    * Trial
+    * Delivered
+
+---
+
+### 5. Database Design
+
+Design and implement models for:
+
+* Users (with roles)
+* Customers
+* Appointments
+* FootwearOrders
+* Enquiries
+
+---
+
+## Output Expectations
+
+* Generate a complete, well-structured project setup
+* Provide database schema and migrations
+* Implement core frontend pages and backend APIs
+* Prioritize stability, clarity, and functionality over visual effects
+
+---
+
+Build the application to be **simple, scalable, and easy to extend later**, with future enhancements such as payments, 3D foot scans, and customer support modules in mind.
